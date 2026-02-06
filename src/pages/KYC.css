@@ -1,0 +1,96 @@
+.kyc-page {
+  min-height: 100vh;
+  padding: 1rem 1rem 3rem;
+  max-width: 480px;
+  margin: 0 auto;
+}
+
+.kyc-header {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.kyc-header .ice-logo-text {
+  margin: 0 0 0.15rem;
+}
+
+.kyc-header .auth-subtitle {
+  font-size: 0.8rem;
+  margin: 0;
+}
+
+.kyc-intro {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+  margin: 0 0 1.5rem;
+}
+
+.kyc-skip {
+  margin-bottom: 1rem;
+  font-size: 0.875rem;
+}
+
+.kyc-skip a {
+  font-weight: 600;
+}
+
+.kyc-form section {
+  margin-bottom: 2rem;
+}
+
+.kyc-form h3 {
+  font-size: 1rem;
+  color: var(--ice-olive);
+  margin: 0 0 1rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.kyc-form label {
+  display: block;
+  margin-bottom: 1rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: var(--text);
+}
+
+.kyc-form label span {
+  display: block;
+  margin-bottom: 0.375rem;
+}
+
+.kyc-form input,
+.kyc-form select {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  font-size: 1rem;
+  background: var(--input-bg);
+  color: var(--text);
+  box-sizing: border-box;
+}
+
+.kyc-form input:focus,
+.kyc-form select:focus {
+  outline: none;
+  border-color: var(--ice-olive);
+}
+
+.kyc-form .btn-primary-ice {
+  width: 100%;
+  padding: 0.875rem;
+  font-size: 1rem;
+  font-weight: 700;
+  background: var(--ice-olive);
+  color: white;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+}
+
+.kyc-form .btn-primary-ice:hover {
+  background: var(--ice-olive-dark);
+}
